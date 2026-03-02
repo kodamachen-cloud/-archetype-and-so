@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;500&display=swap');
+
+:root {
+    --bg-main: #F8F9FA;
+    --border-soft: #DEE2E6;
+    --text-primary: #212529;
+    --text-secondary: #6C757D;
+    --accent: #343A40;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-primary);
+}
+
+.font-serif {
+    font-family: 'Noto Serif SC', serif;
+}
+
+#options-grid button {
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    padding: 1.25rem 2rem;
+    text-align: left;
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: var(--text-secondary);
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+#options-grid button:hover {
+    background: #FFFFFF;
+    color: var(--text-primary);
+    border-color: var(--accent);
+    padding-left: 2.5rem;
+}
+
+/* Radar Chart Styling Fix */
+#scoreRadarChart {
+    filter: grayscale(1);
+    opacity: 0.8;
+}
+
+/* Representative Quote Box */
+#rep-quote {
+    position: relative;
+    padding-left: 1rem;
+    border-left: 1px solid var(--border-soft);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-main); }
+::-webkit-scrollbar-thumb { background: var(--border-soft); }
+::-webkit-scrollbar-thumb:hover { background: #ADB5BD; }
+
+/* Result card specific adjustments */
+#result-card {
+    transition: box-shadow 1s ease;
+}
+
+#result-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
